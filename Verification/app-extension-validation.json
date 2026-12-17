@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "status": "passed",
+  "app": "DerivedDataRelease/Build/Products/Release-iphonesimulator/ImageChensongFovba.app",
+  "mainBundleId": "com.timelapse.flash.onyx",
+  "expectedMainBundleId": "com.timelapse.flash.onyx",
+  "mainDeviceFamily": [
+    1
+  ],
+  "extensions": [],
+  "errors": []
+}

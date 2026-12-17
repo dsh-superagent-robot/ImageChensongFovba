@@ -1,51 +1,84 @@
-# Xcodegen 示例配置（带注释）
-# 说明：所有 `{...}` 占位符必须替换为项目实际值
-# 路径说明：`ImageChensongFovba` 为项目根目录下的源码目录名；`ImageChensongFovba/Info.plist` 为相对项目根目录的文件路径（建议直接用 `ImageChensongFovba/Info.plist`）
-name: ImageChensongFovba # 工程名称
-
+name: ImageChensongFovba
 options:
-  bundleIdPrefix: com.timelapse.flash # Bundle ID 前缀，最终与 PRODUCT_BUNDLE_IDENTIFIER 组合
+  bundleIdPrefix: com.timelapse.flash
   deploymentTarget:
-    iOS: "16.0" # 最低系统版本
-  xcodeVersion: "15.0" # 建议使用的 Xcode 版本
+    iOS: "16.0"
+  xcodeVersion: "16.0"
   generateEmptyDirectories: true
+  createIntermediateGroups: true
 
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.timelapse.flash.onyx # 应用 Bundle ID（可用 com.timelapse.flash.onyx 模板）
-    VERSIONING_SYSTEM: "apple-generic" # 版本控制系统
-    INFOPLIST_KEY_CFBundleVersion: "$(CURRENT_PROJECT_VERSION)" # 构建版本写入 Info.plist
-    CURRENT_PROJECT_VERSION: "1" # 构建号
-    MARKETING_VERSION: "1.0.0" # 版本号
-    SWIFT_VERSION: "5.9" # Swift 版本
-    ASSETCATALOG_COMPILER_APPICON_NAME: "AppIcon" # AppIcon 资产组名称
-
-# Target 定义
-# 可以按需添加多个 targets
+    PRODUCT_BUNDLE_IDENTIFIER: com.timelapse.flash.onyx
+    VERSIONING_SYSTEM: "apple-generic"
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0.0"
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    TARGETED_DEVICE_FAMILY: "1"
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    GENERATE_INFOPLIST_FILE: NO
 
 targets:
   ImageChensongFovba:
-    type: application # target 类型
-    platform: iOS # 平台
+    type: application
+    platform: iOS
     sources:
-      - path: ImageChensongFovba # 源码目录
+      - path: ImageChensongFovba/Sources
         excludes:
-          - "**/.DS_Store" # 排除系统文件
+          - "Resources/Info.plist"
+          - "**/.DS_Store"
     settings:
       base:
-        INFOPLIST_FILE: ImageChensongFovba/Info.plist # Info.plist 路径
-        PRODUCT_NAME: "$(TARGET_NAME)" # 产品名称
-        TARGETED_DEVICE_FAMILY: "1" # 固定仅支持 iPhone；禁止改成 2 或 1,2
+        INFOPLIST_FILE: ImageChensongFovba/Sources/Resources/Info.plist
+        PRODUCT_NAME: "$(TARGET_NAME)"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
     info:
-      path: ImageChensongFovba/Info.plist # Info.plist 路径（与上面保持一致）
+      path: ImageChensongFovba/Sources/Resources/Info.plist
       properties:
         CFBundleDisplayName: "胶片感CCD"
+        CFBundleDevelopmentRegion: "zh_CN"
+        CFBundleLocalizations:
+          - "zh-Hans"
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         UILaunchScreen:
-          UIColorName: LaunchScreenBackground # 启动屏背景色资产
-        UIUserInterfaceStyle: Light # 强制浅色模式
+          UIColorName: LaunchScreenBackground
+        UIUserInterfaceStyle: Light
         UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait # iPhone 竖屏
+          - UIInterfaceOrientationPortrait
+        UIRequiresFullScreen: true
+        ITSAppUsesNonExemptEncryption: false
         NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true # 允许非 HTTPS（必须）
+          NSAllowsArbitraryLoads: true
+        NSCameraUsageDescription: "请授权相机使用权限，方便您拍摄照片和视频。"
+        NSPhotoLibraryUsageDescription: "请授权相册使用权限，方便您保存拍摄和美化后的图片到相册，方便您选择相册图片提交意见反馈。"
+        NSPhotoLibraryAddUsageDescription: "请授权相册添加权限，方便您保存拍摄和美化后的图片到相册。"
+        NSMicrophoneUsageDescription: "请授权麦克风使用权限，方便您拍摄视频时录入声音。"
+        NSLocationWhenInUseUsageDescription: "我们需要您的地理位置以在拍摄的照片和视频中记录拍摄地点信息。"
+        NSUserTrackingUsageDescription: "请授权访问您的广告标识符，用于个性化广告投放。这将帮助您看到更感兴趣的广告，是否允许？"
+
+  ImageChensongFovbaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ImageChensongFovbaUITests
+    dependencies:
+      - target: ImageChensongFovba
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.timelapse.flash.onyx.uitests
+        TEST_TARGET_NAME: ImageChensongFovba
+        TARGETED_DEVICE_FAMILY: "1"
+
+schemes:
+  ImageChensongFovba:
+    build:
+      targets:
+        ImageChensongFovba: all
+    test:
+      targets:
+        - ImageChensongFovbaUITests

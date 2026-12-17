@@ -1,0 +1,4 @@
+app: DerivedDataRelease/Build/Products/Release-iphonesimulator/ImageChensongFovba.app
+CFBundleIdentifier: com.timelapse.flash.onyx
+CFBundleDisplayName: 胶片感CCD
+UIDeviceFamily: [1]embedded extensions: none

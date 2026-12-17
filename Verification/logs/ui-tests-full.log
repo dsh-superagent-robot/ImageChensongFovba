@@ -1,0 +1,559 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -project ImageChensongFovba.xcodeproj -scheme ImageChensongFovba -destination "platform=iOS Simulator,id=179EDFC0-DC7B-45C1-BCD1-00E3157E7A34" -derivedDataPath ./DerivedData -resultBundlePath /tmp/icf-final.xcresult "-only-testing:ImageChensongFovbaUITests" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/tmp/icf-final.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'ImageChensongFovbaUITests' in project 'ImageChensongFovba'
+        ➜ Explicit dependency on target 'ImageChensongFovba' in project 'ImageChensongFovba'
+    Target 'ImageChensongFovba' in project 'ImageChensongFovba' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+
+SwiftDriver ImageChensongFovbaUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ImageChensongFovbaUITests -Onone @/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/Info.plist /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba/Sources/Resources/Info.plist (in target 'ImageChensongFovba' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-infoPlistUtility /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba/Sources/Resources/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovba.build/assetcatalog_generated_info.plist -o /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/Info.plist
+
+CopySwiftLibs /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app (in target 'ImageChensongFovba' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/ImageChensongFovba.debug.dylib --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/Frameworks --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/PlugIns --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/SystemExtensions --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.Gv3K62/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovba.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovba.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ ImageChensongFovbaUITests (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+
+SwiftCompile normal arm64 (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    
+
+SwiftCompile normal arm64 Compiling\ ImageChensongFovbaUITests.swift /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:9:9: warning: main actor-isolated property 'app' can not be mutated from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: mutation of this property is only permitted within the actor
+  6 | 
+  7 |     override func setUpWithError() throws {
+  8 |         continueAfterFailure = false
+  9 |         app = XCUIApplication()
+    |         `- warning: main actor-isolated property 'app' can not be mutated from a nonisolated context
+ 10 |         app.terminate()
+ 11 |         sleep(1)
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:9:15: warning: call to main actor-isolated initializer 'init()' in a synchronous nonisolated context [#ActorIsolatedCall]
+  7 |     override func setUpWithError() throws {
+  8 |         continueAfterFailure = false
+  9 |         app = XCUIApplication()
+    |               `- warning: call to main actor-isolated initializer 'init()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 10 |         app.terminate()
+ 11 |         sleep(1)
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIApplication.h:29:1: note: calls to initializer 'init()' from outside of its actor context are implicitly asynchronous
+ 27 |  * Returns a proxy for the application specified by the "Target Application" target setting.
+ 28 |  */
+ 29 | - (instancetype)init NS_DESIGNATED_INITIALIZER;
+    | `- note: calls to initializer 'init()' from outside of its actor context are implicitly asynchronous
+ 30 | + (instancetype)new;
+ 31 | 
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:10:13: warning: call to main actor-isolated instance method 'terminate()' in a synchronous nonisolated context [#ActorIsolatedCall]
+  8 |         continueAfterFailure = false
+  9 |         app = XCUIApplication()
+ 10 |         app.terminate()
+    |             `- warning: call to main actor-isolated instance method 'terminate()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIApplication.h:84:1: note: calls to instance method 'terminate()' from outside of its actor context are implicitly asynchronous
+ 82 |  * is sent to the process.
+ 83 |  */
+ 84 | - (void)terminate;
+    | `- note: calls to instance method 'terminate()' from outside of its actor context are implicitly asynchronous
+ 85 | 
+ 86 | /*!
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:10:9: warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: property declared here
+  6 | 
+  7 |     override func setUpWithError() throws {
+  8 |         continueAfterFailure = false
+  9 |         app = XCUIApplication()
+ 10 |         app.terminate()
+    |         `- warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:12:13: warning: main actor-isolated property 'launchArguments' can not be mutated from a nonisolated context
+ 10 |         app.terminate()
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+    |             `- warning: main actor-isolated property 'launchArguments' can not be mutated from a nonisolated context
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+ 14 |         app.launch()
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIApplication.h:93:51: note: mutation of this property is only permitted within the actor
+ 91 |  * is launched.
+ 92 |  */
+ 93 | @property (nonatomic, copy) NSArray <NSString *> *launchArguments;
+    |                                                   `- note: mutation of this property is only permitted within the actor
+ 94 | 
+ 95 | /*!
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:12:9: warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: property declared here
+  6 | 
+  7 |     override func setUpWithError() throws {
+    :
+ 10 |         app.terminate()
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+    |         `- warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+ 14 |         app.launch()
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:13:13: warning: main actor-isolated property 'launchEnvironment' can not be mutated from a nonisolated context
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+    |             `- warning: main actor-isolated property 'launchEnvironment' can not be mutated from a nonisolated context
+ 14 |         app.launch()
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIApplication.h:102:68: note: mutation of this property is only permitted within the actor
+100 |  * is launched.
+101 |  */
+102 | @property (nonatomic, copy) NSDictionary <NSString *, NSString *> *launchEnvironment;
+    |                                                                    `- note: mutation of this property is only permitted within the actor
+103 | 
+104 | /*!
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:13:9: warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: property declared here
+  6 | 
+  7 |     override func setUpWithError() throws {
+    :
+ 11 |         sleep(1)
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+    |         `- warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+ 14 |         app.launch()
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:14:13: warning: call to main actor-isolated instance method 'launch()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+ 14 |         app.launch()
+    |             `- warning: call to main actor-isolated instance method 'launch()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+ 16 |             for label in ["允许", "允许访问所有照片", "Allow", "Allow Full Access", "好"] {
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIApplication.h:54:1: note: calls to instance method 'launch()' from outside of its actor context are implicitly asynchronous
+ 52 |  * at that point.
+ 53 | */
+ 54 | - (void)launch;
+    | `- note: calls to instance method 'launch()' from outside of its actor context are implicitly asynchronous
+ 55 | 
+ 56 | /*!
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:14:9: warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: property declared here
+  6 | 
+  7 |     override func setUpWithError() throws {
+    :
+ 12 |         app.launchArguments = ["-icfUITest", "-ApplePersistenceIgnoreState", "YES"]
+ 13 |         app.launchEnvironment["ICF_UI_TEST"] = "1"
+ 14 |         app.launch()
+    |         `- warning: main actor-isolated property 'app' can not be referenced from a nonisolated context
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+ 16 |             for label in ["允许", "允许访问所有照片", "Allow", "Allow Full Access", "好"] {
+
+
+SwiftCompile normal arm64 /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-SwiftPerFileCompile ImageChensongFovbaUITests.swift
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:17:43: warning: main actor-isolated subscript 'subscript(_:)' can not be referenced from a nonisolated context
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+ 16 |             for label in ["允许", "允许访问所有照片", "Allow", "Allow Full Access", "好"] {
+ 17 |                 let button = alert.buttons[label]
+    |                                           `- warning: main actor-isolated subscript 'subscript(_:)' can not be referenced from a nonisolated context
+ 18 |                 if button.exists {
+ 19 |                     button.tap()
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIElementQuery.h:46:1: note: subscript declared here
+44 | 
+45 | /*! Keyed subscripting is implemented as a shortcut for matching an identifier only. For example, app.descendants["Foo"] -> XCUIElement. */
+46 | - (XCUIElement *)objectForKeyedSubscript:(NSString *)key;
+   | `- note: subscript declared here
+47 | 
+48 | /*! Immediately evaluates the query and returns an array of elements bound to the resulting accessibility elements. */
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:17:36: warning: main actor-isolated property 'buttons' can not be referenced from a nonisolated context
+ 15 |         let monitor = addUIInterruptionMonitor(withDescription: "system-permissions") { alert in
+ 16 |             for label in ["允许", "允许访问所有照片", "Allow", "Allow Full Access", "好"] {
+ 17 |                 let button = alert.buttons[label]
+    |                                    `- warning: main actor-isolated property 'buttons' can not be referenced from a nonisolated context
+ 18 |                 if button.exists {
+ 19 |                     button.tap()
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIElementTypeQueryProvider.h:22:46: note: property declared here
+ 20 | @property (readonly, copy) XCUIElementQuery *alerts;
+ 21 | @property (readonly, copy) XCUIElementQuery *dialogs;
+ 22 | @property (readonly, copy) XCUIElementQuery *buttons;
+    |                                              `- note: property declared here
+ 23 | @property (readonly, copy) XCUIElementQuery *radioButtons;
+ 24 | @property (readonly, copy) XCUIElementQuery *radioGroups;
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:18:27: warning: main actor-isolated property 'exists' can not be referenced from a nonisolated context
+ 16 |             for label in ["允许", "允许访问所有照片", "Allow", "Allow Full Access", "好"] {
+ 17 |                 let button = alert.buttons[label]
+ 18 |                 if button.exists {
+    |                           `- warning: main actor-isolated property 'exists' can not be referenced from a nonisolated context
+ 19 |                     button.tap()
+ 20 |                     return true
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIElement.h:54:27: note: property declared here
+ 52 | 
+ 53 | /*! Test to determine if the element exists. */
+ 54 | @property (readonly) BOOL exists;
+    |                           `- note: property declared here
+ 55 | 
+ 56 | /*! Waits the specified amount of time for the element's exist property to be true and returns false if the timeout expires without the element coming into existence. */
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:19:28: warning: call to main actor-isolated instance method 'tap()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 17 |                 let button = alert.buttons[label]
+ 18 |                 if button.exists {
+ 19 |                     button.tap()
+    |                            `- warning: call to main actor-isolated instance method 'tap()' in a synchronous nonisolated context [#ActorIsolatedCall]
+ 20 |                     return true
+ 21 |                 }
+
+/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUIElement.h:139:1: note: calls to instance method 'tap()' from outside of its actor context are implicitly asynchronous
+137 |  * Sends a tap event to a hittable point computed for the element.
+138 |  */
+139 | - (void)tap API_UNAVAILABLE(tvos);
+    | `- note: calls to instance method 'tap()' from outside of its actor context are implicitly asynchronous
+140 | 
+141 | /*!
+
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovbaUITests/ImageChensongFovbaUITests.swift:29:9: warning: main actor-isolated property 'app' can not be mutated from a nonisolated context
+  3 | @MainActor
+  4 | final class ImageChensongFovbaUITests: XCTestCase {
+  5 |     private var app: XCUIApplication!
+    |                 `- note: mutation of this property is only permitted within the actor
+  6 | 
+  7 |     override func setUpWithError() throws {
+    :
+ 27 | 
+ 28 |     override func tearDownWithError() throws {
+ 29 |         app = nil
+    |         `- warning: main actor-isolated property 'app' can not be mutated from a nonisolated context
+ 30 |     }
+ 31 | 
+
+[#ActorIsolatedCall]: <https://docs.swift.org/compiler/documentation/diagnostics/actor-isolated-call>
+SwiftDriverJobDiscovery normal arm64 Emitting module for ImageChensongFovbaUITests (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+
+SwiftDriver\ Compilation\ Requirements ImageChensongFovbaUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ImageChensongFovbaUITests -Onone @/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftsourceinfo (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftsourceinfo /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+Copy /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.abi.json (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.abi.json /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+SwiftDriverJobDiscovery normal arm64 Compiling ImageChensongFovbaUITests.swift (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+
+SwiftDriver\ Compilation ImageChensongFovbaUITests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ImageChensongFovbaUITests -Onone @/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -target arm64-apple-ios16.0-simulator -g -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 6 -I /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -parse-as-library -c -j12 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache -output-file-map /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex -sdk-module-cache-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-generated-files.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-own-target-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests-project-headers.hmap -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources-normal/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources/arm64 -Xcc -I/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests-Swift.h -working-directory /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/ImageChensongFovbaUITests normal (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk/Developer/Library/Frameworks -filelist /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/ImageChensongFovbaUITests
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba.xcodeproj: ImageChensongFovbaUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/XCTest.framework/XCTest' which was built for newer version 17.0
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba.xcodeproj: ImageChensongFovbaUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/libXCTestSwiftSupport.dylib' which was built for newer version 17.0
+/Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba.xcodeproj: ImageChensongFovbaUITests: ld: warning: building for iOS-simulator-16.0, but linking with dylib '@rpath/XCUIAutomation.framework/XCUIAutomation' which was built for newer version 17.0
+
+CopySwiftLibs /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/ImageChensongFovbaUITests --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/Frameworks --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/PlugIns --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/SystemExtensions --scan-folder /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.Gv3K62/Metal.xctoolchain --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'ImageChensongFovbaUITests' from project 'ImageChensongFovba')
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.1.266.1.Gv3K62/Metal.xctoolchain --module-name ImageChensongFovbaUITests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk --xcode-version 27A9275 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.timelapse.flash.onyx.uitests --output /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest --target-triple arm64-apple-ios16.0-simulator --binary-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Products/Debug-iphonesimulator/ImageChensongFovbaUITests-Runner.app/PlugIns/ImageChensongFovbaUITests.xctest/ImageChensongFovbaUITests --dependency-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests_dependency_info.dat --stringsdata-file /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.SwiftFileList --metadata-file-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests.DependencyMetadataFileList --static-metadata-file-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/ImageChensongFovbaUITests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ImageChensongFovba.build/Debug-iphonesimulator/ImageChensongFovbaUITests.build/Objects-normal/arm64/ImageChensongFovbaUITests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-17 18:20:10.456 appintentsmetadataprocessor[12083:20200894] Starting appintentsmetadataprocessor export
+2026-12-17 18:20:10.457 appintentsmetadataprocessor[12083:20200894] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+2026-12-17 18:20:10.484 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:20:11.104971+0800 ImageChensongFovbaUITests-Runner[12084:20200970] [Default] Running tests...
+objc[12084]: Class AKAlertImageURLProvider is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit (0x11e471738) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI (0x70097cd820). One of the two will be used. Which one is undefined.
+objc[12084]: Class AKBiometricRatchetUtility is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit (0x11e472e30) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI (0x70097cd898). One of the two will be used. Which one is undefined.
+Test Suite 'All tests' started at 2026-12-17 18:20:12.097.
+Test Suite 'ImageChensongFovbaUITests.xctest' started at 2026-12-17 18:20:12.098.
+Test Suite 'ImageChensongFovbaUITests' started at 2026-12-17 18:20:12.098.
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes]' started.
+    t =     0.01s Start Test at 2026-12-17 18:20:12.104
+    t =     0.03s Set Up
+    t =     0.03s     Terminate com.timelapse.flash.onyx:0
+objc[12084]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x7010cf4310) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x701142c398). One of the two will be used. Which one is undefined.
+    t =     1.04s     Open com.timelapse.flash.onyx
+    t =     1.04s         Launch com.timelapse.flash.onyx
+2026-12-17 18:20:13.175 xcodebuild[12058:20200745] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:20:13.175 xcodebuild[12058:20200745] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:20:13.190 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.48s             Setting up automation session
+    t =     2.02s             Wait for com.timelapse.flash.onyx to idle
+<unknown>:0: warning: -[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes] : Invalid frame dimension (negative or non-finite).
+    t =     3.16s Waiting 20.0s for "tab.icfHome" Button to exist
+    t =     4.18s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =     4.18s         Checking existence of `"tab.icfHome" Button`
+    t =     4.23s Waiting 4.0s for "故事拼图" Button to exist
+    t =     5.26s     Checking `Expect predicate `existsNoRetry == 1` for object "故事拼图" Button`
+    t =     5.26s         Checking existence of `"故事拼图" Button`
+    t =     5.29s Tap "故事拼图" Button
+    t =     5.29s     Wait for com.timelapse.flash.onyx to idle
+    t =     5.29s     Find the "故事拼图" Button
+    t =     5.30s     Check for interrupting elements affecting "故事拼图" Button
+    t =     5.31s     Synthesize event
+    t =     5.60s     Wait for com.timelapse.flash.onyx to idle
+    t =     6.02s Waiting 8.0s for "拼图" NavigationBar to exist
+    t =     7.05s     Checking `Expect predicate `existsNoRetry == 1` for object "拼图" NavigationBar`
+    t =     7.05s         Checking existence of `"拼图" NavigationBar`
+    t =     7.13s Added attachment named '11-collage-category'
+    t =     7.13s Tap Button (Element at index 0)
+    t =     7.13s     Wait for com.timelapse.flash.onyx to idle
+    t =     7.13s     Find the Button (Element at index 0)
+    t =     7.14s     Check for interrupting elements affecting "返回" Button
+    t =     7.14s     Synthesize event
+    t =     7.42s     Wait for com.timelapse.flash.onyx to idle
+    t =     8.77s Waiting 4.0s for "用 AI 把照片变成电影感海报" StaticText to exist
+    t =     9.79s     Checking `Expect predicate `existsNoRetry == 1` for object "用 AI 把照片变成电影感海报" StaticText`
+    t =     9.79s         Checking existence of `"用 AI 把照片变成电影感海报" StaticText`
+    t =     9.80s Tap "用 AI 把照片变成电影感海报" StaticText
+    t =     9.80s     Wait for com.timelapse.flash.onyx to idle
+    t =     9.81s     Find the "用 AI 把照片变成电影感海报" StaticText
+    t =     9.81s     Check for interrupting elements affecting "用 AI 把照片变成电影感海报" StaticText
+    t =     9.82s     Synthesize event
+    t =    10.11s     Wait for com.timelapse.flash.onyx to idle
+    t =    10.55s Waiting 8.0s for "AI百变风" NavigationBar to exist
+    t =    11.58s     Checking `Expect predicate `existsNoRetry == 1` for object "AI百变风" NavigationBar`
+    t =    11.58s         Checking existence of `"AI百变风" NavigationBar`
+    t =    11.66s Added attachment named '12-ai-poster'
+    t =    11.66s Tap Button (Element at index 0)
+    t =    11.66s     Wait for com.timelapse.flash.onyx to idle
+    t =    11.67s     Find the Button (Element at index 0)
+    t =    11.67s     Check for interrupting elements affecting "返回" Button
+    t =    11.68s     Synthesize event
+    t =    11.97s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.38s Added attachment named '13-home-restored'
+    t =    13.38s Tear Down
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes]' passed (13.600 seconds).
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-17 18:20:25.705
+    t =     0.02s Set Up
+    t =     0.02s     Terminate com.timelapse.flash.onyx:12139
+2026-12-17 18:20:25.755 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:20:25.755 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.09s     Open com.timelapse.flash.onyx
+    t =     2.09s         Launch com.timelapse.flash.onyx
+2026-12-17 18:20:27.798 xcodebuild[12058:20200745] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:20:27.798 xcodebuild[12058:20200745] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:20:27.807 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.30s             Setting up automation session
+    t =     2.92s             Wait for com.timelapse.flash.onyx to idle
+<unknown>:0: warning: -[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall] : Invalid frame dimension (negative or non-finite).
+    t =     4.03s Waiting 20.0s for "tab.icfHome" Button to exist
+    t =     5.05s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =     5.06s         Checking existence of `"tab.icfHome" Button`
+    t =     5.18s Added attachment named '01-home-expanded'
+    t =     5.18s Swipe up Target Application 'com.timelapse.flash.onyx'
+    t =     5.18s     Wait for com.timelapse.flash.onyx to idle
+    t =     5.18s     Find the Target Application 'com.timelapse.flash.onyx'
+    t =     5.19s     Check for interrupting elements affecting "胶片感CCD" Application
+    t =     5.19s     Synthesize event
+    t =     5.61s     Wait for com.timelapse.flash.onyx to idle
+    t =     7.30s Added attachment named '02-home-collapsed'
+    t =     7.30s Waiting 4.0s for "home.switchStyle" Button to exist
+    t =     8.32s     Checking `Expect predicate `existsNoRetry == 1` for object "home.switchStyle" Button`
+    t =     8.32s         Checking existence of `"home.switchStyle" Button`
+    t =     8.33s         Capturing element debug description
+    t =     9.36s     Checking `Expect predicate `existsNoRetry == 1` for object "home.switchStyle" Button`
+    t =     9.36s         Checking existence of `"home.switchStyle" Button`
+    t =     9.38s         Capturing element debug description
+    t =    10.30s     Checking `Expect predicate `existsNoRetry == 1` for object "home.switchStyle" Button`
+    t =    10.30s         Checking existence of `"home.switchStyle" Button`
+    t =    10.32s         Capturing element debug description
+    t =    11.31s     Checking `Expect predicate `existsNoRetry == 1` for object "home.switchStyle" Button`
+    t =    11.31s         Checking existence of `"home.switchStyle" Button`
+    t =    11.33s         Capturing element debug description
+    t =    11.33s     Checking existence of `"home.switchStyle" Button`
+    t =    11.34s Collecting debug information to assist test failure triage
+    t =    11.34s     Requesting snapshot of accessibility hierarchy for app with pid 12275
+    t =    11.36s Tap "tab.icfMine" Button
+    t =    11.36s     Wait for com.timelapse.flash.onyx to idle
+    t =    11.36s     Find the "tab.icfMine" Button
+    t =    11.37s     Check for interrupting elements affecting "tab.icfMine" Button
+    t =    11.38s     Synthesize event
+    t =    11.67s     Wait for com.timelapse.flash.onyx to idle
+    t =    11.70s Waiting 8.0s for "我的" StaticText to exist
+    t =    12.71s     Checking `Expect predicate `existsNoRetry == 1` for object "我的" StaticText`
+    t =    12.72s         Checking existence of `"我的" StaticText`
+    t =    12.82s Added attachment named '04-mine'
+    t =    12.82s Checking existence of `"mine.memberCard" Button`
+    t =    12.82s Tap "mine.memberCard" Button
+    t =    12.83s     Wait for com.timelapse.flash.onyx to idle
+    t =    12.83s     Find the "mine.memberCard" Button
+    t =    12.84s     Check for interrupting elements affecting "mine.memberCard" Button
+    t =    12.84s     Synthesize event
+    t =    13.24s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.25s Waiting 8.0s for "关闭" Button to exist
+    t =    14.28s     Checking `Expect predicate `existsNoRetry == 1` for object "关闭" Button`
+    t =    14.28s         Checking existence of `"关闭" Button`
+    t =    14.32s Checking existence of `"恢复购买" Button`
+    t =    14.34s Find the "恢复购买" Button
+    t =    14.36s Find the "会员服务协议" Button
+    t =    14.38s Checking existence of `Button (First Match)`
+    t =    14.40s Find the Button (First Match)
+    t =    14.47s Added attachment named '05-paywall'
+    t =    14.47s Tap "关闭" Button
+    t =    14.47s     Wait for com.timelapse.flash.onyx to idle
+    t =    14.47s     Find the "关闭" Button
+    t =    14.48s     Check for interrupting elements affecting "xmark" Button
+    t =    14.49s     Synthesize event
+    t =    14.78s     Wait for com.timelapse.flash.onyx to idle
+    t =    16.19s Added attachment named '06-mine-after-paywall'
+    t =    16.19s Tap "tab.icfCamera" Button
+    t =    16.19s     Wait for com.timelapse.flash.onyx to idle
+    t =    16.19s     Find the "tab.icfCamera" Button
+    t =    16.21s     Check for interrupting elements affecting "tab.icfCamera" Button
+    t =    16.21s     Synthesize event
+    t =    16.50s     Wait for com.timelapse.flash.onyx to idle
+    t =    18.65s Added attachment named '07-camera'
+    t =    18.65s Waiting 8.0s for "camera.shutter" Button to exist
+    t =    19.66s     Checking `Expect predicate `existsNoRetry == 1` for object "camera.shutter" Button`
+    t =    19.67s         Checking existence of `"camera.shutter" Button`
+    t =    19.70s Tap "camera.shutter" Button
+    t =    19.70s     Wait for com.timelapse.flash.onyx to idle
+    t =    19.70s     Find the "camera.shutter" Button
+    t =    19.72s     Check for interrupting elements affecting "camera.shutter" Button
+    t =    19.73s     Synthesize event
+    t =    20.02s     Wait for com.timelapse.flash.onyx to idle
+    t =    23.28s Waiting 8.0s for "保存" Button to exist
+    t =    24.29s     Checking `Expect predicate `existsNoRetry == 1` for object "保存" Button`
+    t =    24.29s         Checking existence of `"保存" Button`
+    t =    24.39s Added attachment named '08-photo-result'
+    t =    24.39s Waiting 4.0s for "去修图" Button to exist
+    t =    25.42s     Checking `Expect predicate `existsNoRetry == 1` for object "去修图" Button`
+    t =    25.42s         Checking existence of `"去修图" Button`
+    t =    25.45s Tap "去修图" Button
+    t =    25.45s     Wait for com.timelapse.flash.onyx to idle
+    t =    25.45s     Find the "去修图" Button
+    t =    25.47s     Check for interrupting elements affecting "去修图" Button
+    t =    25.48s     Synthesize event
+    t =    25.77s     Wait for com.timelapse.flash.onyx to idle
+    t =    26.17s Waiting 8.0s for "图片美化" StaticText to exist
+    t =    27.19s     Checking `Expect predicate `existsNoRetry == 1` for object "图片美化" StaticText`
+    t =    27.19s         Checking existence of `"图片美化" StaticText`
+    t =    27.30s Added attachment named '09-editor-tools'
+    t =    27.30s Checking existence of `"调整" Button`
+    t =    27.31s Tap "调整" Button
+    t =    27.31s     Wait for com.timelapse.flash.onyx to idle
+    t =    27.32s     Find the "调整" Button
+    t =    27.33s     Check for interrupting elements affecting "调整" Button
+    t =    27.34s     Synthesize event
+    t =    27.62s     Wait for com.timelapse.flash.onyx to idle
+    t =    28.73s Added attachment named '10-editor-adjust'
+    t =    28.73s Checking existence of `"editor.close" Button`
+    t =    28.74s Tap "editor.close" Button
+    t =    28.74s     Wait for com.timelapse.flash.onyx to idle
+    t =    28.74s     Find the "editor.close" Button
+    t =    28.75s     Check for interrupting elements affecting "editor.close" Button
+    t =    28.76s     Synthesize event
+    t =    29.05s     Wait for com.timelapse.flash.onyx to idle
+    t =    30.39s Checking existence of `"返回" Button`
+    t =    30.41s Tap "返回" Button
+    t =    30.41s     Wait for com.timelapse.flash.onyx to idle
+    t =    30.42s     Find the "返回" Button
+    t =    30.43s     Check for interrupting elements affecting "返回" Button
+    t =    30.45s     Synthesize event
+    t =    30.74s     Wait for com.timelapse.flash.onyx to idle
+    t =    31.08s Tap "tab.icfHome" Button
+    t =    31.08s     Wait for com.timelapse.flash.onyx to idle
+    t =    31.09s     Find the "tab.icfHome" Button
+    t =    31.11s     Check for interrupting elements affecting "tab.icfHome" Button
+    t =    31.12s     Synthesize event
+    t =    31.40s     Wait for com.timelapse.flash.onyx to idle
+    t =    31.40s Waiting 5.0s for "tab.icfHome" Button to exist
+    t =    32.43s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =    32.43s         Checking existence of `"tab.icfHome" Button`
+    t =    32.46s Tear Down
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall]' passed (32.677 seconds).
+Test Suite 'ImageChensongFovbaUITests' passed at 2026-12-17 18:20:58.382.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 46.277 (46.284) seconds
+Test Suite 'ImageChensongFovbaUITests.xctest' passed at 2026-12-17 18:20:58.382.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 46.277 (46.284) seconds
+Test Suite 'All tests' passed at 2026-12-17 18:20:58.382.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 46.277 (46.285) seconds
+2026-12-17 18:20:58.433 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:20:58.433 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:20:58.447 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:20:58.447 xcodebuild[12058:20200745] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:21:30.360 xcodebuild[12058:20200745] [MT] IDETestOperationsObserverDebug: 79.899 elapsed -- Testing started completed.
+2026-12-17 18:21:30.360 xcodebuild[12058:20200745] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-17 18:21:30.360 xcodebuild[12058:20200745] [MT] IDETestOperationsObserverDebug: 79.899 sec, +79.899 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/icf-final.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started

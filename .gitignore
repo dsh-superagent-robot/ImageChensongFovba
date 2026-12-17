@@ -21,4 +21,5 @@ Podfile.lock
 # Factory project defaults
 /build/
 /DerivedData/
+/DerivedDataRelease/
 /AGENTS.md

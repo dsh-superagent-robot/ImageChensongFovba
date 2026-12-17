@@ -1,0 +1,11 @@
+火山图片生成联调（摘要，未保存图片内容）
+endpoint: http://47.237.69.66:8089/huoshan/cvimages/request
+req_key: seededit_v3.0
+outer_code: 0
+outer_msg: ''
+inner_code: 10000
+request_id: 20261217174243A988529741AB039FB547
+time_elapsed_ms: 980.23091ms
+image_count: 1
+first_image_base64_length: 35860
+result: success (code 0 / data.code 10000)
