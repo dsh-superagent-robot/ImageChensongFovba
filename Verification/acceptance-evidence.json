@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "sourceCommit": "64d51b3a6e45cce4e28151fe3a3048d52a6784f7",
+  "generatedAt": "2026-12-17T18:28:00+08:00",
+  "environment": {
+    "xcode": "Xcode 27.1 / iOS 18.0 simulator (iPhone 16, id 179EDFC0-DC7B-45C1-BCD1-00E3157E7A34)",
+    "toolchain": "Swift 6.0, SWIFT_STRICT_CONCURRENCY=complete",
+    "deploymentTarget": "iOS 16.0",
+    "buildCommand": "xcodebuild -project ImageChensongFovba.xcodeproj -scheme ImageChensongFovba -sdk iphonesimulator -destination 'platform=iOS Simulator,id=179EDFC0-DC7B-45C1-BCD1-00E3157E7A34' -derivedDataPath ./DerivedData CODE_SIGNING_ALLOWED=NO build"
+  },
+  "checks": [
+    {
+      "id": "build-debug",
+      "kind": "build",
+      "status": "passed",
+      "detail": "Debug simulator build succeeded; no compiler errors or warnings in app sources.",
+      "evidence": "Verification/logs/build-debug.log"
+    },
+    {
+      "id": "build-release",
+      "kind": "build",
+      "status": "passed",
+      "detail": "Release simulator build succeeded. CODE_SIGNING_ALLOWED=NO was passed only on the command line.",
+      "evidence": "Verification/logs/build-release.log"
+    },
+    {
+      "id": "ui-tests-final",
+      "kind": "test-suite",
+      "status": "passed",
+      "detail": "Final XCUITest suite: testCreativeRoutes, testOnboardingFlow and testPrimaryNavigationAndPaywall all passed; 3 tests, 0 failures.",
+      "evidence": "Verification/logs/ui-tests-final.log"
+    },
+    {
+      "id": "app-extensions-and-device-family",
+      "kind": "configuration",
+      "status": "passed",
+      "detail": "No embedded extension; Bundle ID com.timelapse.flash.onyx; UIDeviceFamily [1] in the actual Release product.",
+      "evidence": "Verification/app-extension-validation.json, Verification/logs/release-bundle.txt"
+    },
+    {
+      "id": "onboarding-first-run",
+      "kind": "route",
+      "status": "passed",
+      "detail": "Fresh state: privacy consent -> page 1 -> page 2 -> page 3 paywall -> close -> Home. Page 3 paywall shows Restore and is dismissible.",
+      "evidence": "Verification/logs/ui-tests-onboarding.log, Verification/screenshots/14-privacy-consent.png, 15-onboarding-page1.png, 16-onboarding-page2.png, 17-onboarding-paywall.png, 18-onboarding-complete-home.png"
+    },
+    {
+      "id": "primary-navigation-paywall-camera-editor",
+      "kind": "route",
+      "status": "passed",
+      "detail": "XCUITest exercised Home expanded/collapsed, secondary Home, Mine, paywall full-screen close, Camera tab, shutter capture, photo result, editor tools and adjust tab, then returned Home.",
+      "evidence": "Verification/logs/ui-tests-primary.log, Verification/screenshots/01-home-expanded.png, 02-home-collapsed.png, 03-secondary-home.png, 04-mine.png, 05-paywall.png, 07-camera.png, 08-photo-result.png, 09-editor-tools.png, 10-editor-adjust.png"
+    },
+    {
+      "id": "paywall-one-screen",
+      "kind": "layout",
+      "status": "passed",
+      "detail": "Automated assertions confirmed the primary CTA, Restore, and membership terms were present and hittable without scrolling on the test device; screenshots captured at 393x852 pt.",
+      "evidence": "Verification/screenshots/05-paywall.png, Verification/screenshots/17-onboarding-paywall.png, Verification/logs/ui-tests-primary.log"
+    },
+    {
+      "id": "creative-routes",
+      "kind": "route",
+      "status": "passed",
+      "detail": "Push navigation to Collage category and AI poster succeeded; each page had one visible return entry and was popped back to Home.",
+      "evidence": "Verification/logs/ui-tests-full.log, Verification/screenshots/11-collage-category.png, 12-ai-poster.png, 13-home-restored.png"
+    },
+    {
+      "id": "camera-simulator-capture",
+      "kind": "functional",
+      "status": "passed",
+      "detail": "On the simulator without a physical camera, shutter capture produced the photo result page with Save/Edit/Share/Delete actions.",
+      "evidence": "Verification/screenshots/07-camera.png, Verification/screenshots/08-photo-result.png"
+    },
+    {
+      "id": "editor-open-and-adjust",
+      "kind": "route",
+      "status": "passed",
+      "detail": "Photo result -> Edit opened the editor with the captured image; Adjust tab opened its parameter panel.",
+      "evidence": "Verification/screenshots/09-editor-tools.png, Verification/screenshots/10-editor-adjust.png"
+    },
+    {
+      "id": "api-image-generation",
+      "kind": "api",
+      "status": "passed",
+      "detail": "Live POST to the configured Huoshan image endpoint returned outer code 0, inner data.code 10000 and one Base64 image. The generation service uses the same endpoint/req_key contract.",
+      "evidence": "Verification/logs/api-generation.txt"
+    },
+    {
+      "id": "api-feedback-read",
+      "kind": "api",
+      "status": "passed",
+      "detail": "Live GET to the feedback list endpoint returned HTTP 200, code 0, message 成功 with an empty list for a synthetic guid.",
+      "evidence": "Verification/logs/api-feedback-read.txt"
+    },
+    {
+      "id": "api-feedback-send",
+      "kind": "api",
+      "status": "unverified",
+      "detail": "The compose path is implemented against POST /storekit/feedback/chat, but no production feedback message was sent during verification to avoid writing test content to the live support queue."
+    },
+    {
+      "id": "storekit-purchase-restore",
+      "kind": "functional",
+      "status": "unverified",
+      "detail": "StoreKit 2 product loading, purchase and restore are implemented; no App Store sandbox account/products were available to complete a real transaction. Paywall layout and close behavior were verified."
+    },
+    {
+      "id": "real-device-camera-video-mic-location",
+      "kind": "functional",
+      "status": "unverified",
+      "detail": "Capture, video, microphone, location metadata and film rendering were exercised only on the simulator fallback; no physical iPhone is attached. Real capture quality and permissions remain to be checked on device."
+    },
+    {
+      "id": "visual-appearance",
+      "kind": "visual",
+      "status": "unverified",
+      "detail": "Screenshots were collected and UI hierarchy/frame assertions plus fast OCR were used. The execution model has no image input, so human visual review of spacing, color, typography, overlap and icon detail is still required; this report does not claim human visual acceptance."
+    }
+  ]
+}

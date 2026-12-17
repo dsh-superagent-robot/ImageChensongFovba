@@ -1,0 +1,329 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test -project ImageChensongFovba.xcodeproj -scheme ImageChensongFovba -destination "platform=iOS Simulator,id=179EDFC0-DC7B-45C1-BCD1-00E3157E7A34" -derivedDataPath ./DerivedData -resultBundlePath /tmp/icf-allfinal.xcresult "-only-testing:ImageChensongFovbaUITests" CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+Writing result bundle at path:
+	/tmp/icf-allfinal.xcresult
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'ImageChensongFovbaUITests' in project 'ImageChensongFovba'
+        ➜ Explicit dependency on target 'ImageChensongFovba' in project 'ImageChensongFovba'
+    Target 'ImageChensongFovba' in project 'ImageChensongFovba' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+    cd /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/ImageChensongFovba.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.1.sdk -o /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKStatCaches.noindex/iphonesimulator27.1-24A94232-e829b21a6f8c9b70876ba0858053c04435d3147121984ba087c28d913653d626.sdkstatcache
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /Users/bioc/rea-factory-workflow/projects/ImageChensongFovba/DerivedData/SDKExplicitPrecompiledModules
+
+2026-12-17 18:25:38.819 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:25:39.949969+0800 ImageChensongFovbaUITests-Runner[16415:20217473] [Default] Running tests...
+objc[16415]: Class AKAlertImageURLProvider is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit (0x11c075738) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI (0x7009a31820). One of the two will be used. Which one is undefined.
+objc[16415]: Class AKBiometricRatchetUtility is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit (0x11c076e30) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AuthKitUI.framework/AuthKitUI (0x7009a31898). One of the two will be used. Which one is undefined.
+Test Suite 'All tests' started at 2026-12-17 18:25:42.696.
+Test Suite 'ImageChensongFovbaUITests.xctest' started at 2026-12-17 18:25:42.697.
+Test Suite 'ImageChensongFovbaUITests' started at 2026-12-17 18:25:42.697.
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes]' started.
+    t =     0.00s Start Test at 2026-12-17 18:25:42.701
+    t =     0.06s Set Up
+    t =     0.06s     Terminate com.timelapse.flash.onyx:0
+objc[16415]: Class UIAccessibilityLoaderWebShared is implemented in both /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x700efb4310) and /Library/Developer/CoreSimulator/Volumes/iOS_22A3351/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x700f274398). One of the two will be used. Which one is undefined.
+    t =     1.07s     Open com.timelapse.flash.onyx
+    t =     1.07s         Launch com.timelapse.flash.onyx
+2026-12-17 18:25:43.937 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:25:43.937 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:25:43.963 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     1.65s             Setting up automation session
+    t =     2.33s             Wait for com.timelapse.flash.onyx to idle
+<unknown>:0: warning: -[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes] : Invalid frame dimension (negative or non-finite).
+    t =     3.77s Waiting 20.0s for "tab.icfHome" Button to exist
+    t =     4.84s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =     4.84s         Checking existence of `"tab.icfHome" Button`
+    t =     4.94s Waiting 4.0s for "故事拼图" Button to exist
+    t =     6.01s     Checking `Expect predicate `existsNoRetry == 1` for object "故事拼图" Button`
+    t =     6.02s         Checking existence of `"故事拼图" Button`
+    t =     6.05s Tap "故事拼图" Button
+    t =     6.05s     Wait for com.timelapse.flash.onyx to idle
+    t =     6.05s     Find the "故事拼图" Button
+    t =     6.07s     Check for interrupting elements affecting "故事拼图" Button
+    t =     6.10s     Synthesize event
+    t =     6.41s     Wait for com.timelapse.flash.onyx to idle
+    t =     6.49s Waiting 8.0s for "拼图" NavigationBar to exist
+    t =     7.56s     Checking `Expect predicate `existsNoRetry == 1` for object "拼图" NavigationBar`
+    t =     7.57s         Checking existence of `"拼图" NavigationBar`
+    t =     7.69s Added attachment named '11-collage-category'
+    t =     7.69s Tap Button (Element at index 0)
+    t =     7.69s     Wait for com.timelapse.flash.onyx to idle
+    t =     7.69s     Find the Button (Element at index 0)
+    t =     7.70s     Check for interrupting elements affecting "返回" Button
+    t =     7.70s     Synthesize event
+    t =     7.98s     Wait for com.timelapse.flash.onyx to idle
+    t =     9.33s Waiting 4.0s for "用 AI 把照片变成电影感海报" StaticText to exist
+    t =    10.41s     Checking `Expect predicate `existsNoRetry == 1` for object "用 AI 把照片变成电影感海报" StaticText`
+    t =    10.41s         Checking existence of `"用 AI 把照片变成电影感海报" StaticText`
+    t =    10.43s Tap "用 AI 把照片变成电影感海报" StaticText
+    t =    10.43s     Wait for com.timelapse.flash.onyx to idle
+    t =    10.43s     Find the "用 AI 把照片变成电影感海报" StaticText
+    t =    10.45s     Check for interrupting elements affecting "用 AI 把照片变成电影感海报" StaticText
+    t =    10.47s     Synthesize event
+    t =    10.76s     Wait for com.timelapse.flash.onyx to idle
+    t =    11.19s Waiting 8.0s for "AI百变风" NavigationBar to exist
+    t =    12.26s     Checking `Expect predicate `existsNoRetry == 1` for object "AI百变风" NavigationBar`
+    t =    12.26s         Checking existence of `"AI百变风" NavigationBar`
+    t =    12.39s Added attachment named '12-ai-poster'
+    t =    12.39s Tap Button (Element at index 0)
+    t =    12.39s     Wait for com.timelapse.flash.onyx to idle
+    t =    12.39s     Find the Button (Element at index 0)
+    t =    12.40s     Check for interrupting elements affecting "返回" Button
+    t =    12.40s     Synthesize event
+    t =    12.69s     Wait for com.timelapse.flash.onyx to idle
+    t =    14.11s Added attachment named '13-home-restored'
+    t =    14.11s Tear Down
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testCreativeRoutes]' passed (14.343 seconds).
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testOnboardingFlow]' started.
+    t =     0.00s Start Test at 2026-12-17 18:25:57.044
+    t =     0.02s Set Up
+    t =     0.02s     Terminate com.timelapse.flash.onyx:16493
+2026-12-17 18:25:57.102 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:25:57.102 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.04s     Open com.timelapse.flash.onyx
+    t =     2.04s         Launch com.timelapse.flash.onyx
+2026-12-17 18:25:59.088 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:25:59.088 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:25:59.099 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.26s             Setting up automation session
+    t =     2.87s             Wait for com.timelapse.flash.onyx to idle
+<unknown>:0: warning: -[ImageChensongFovbaUITests.ImageChensongFovbaUITests testOnboardingFlow] : Invalid frame dimension (negative or non-finite).
+    t =     3.98s Terminate com.timelapse.flash.onyx:16628
+2026-12-17 18:26:01.042 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:26:01.042 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     6.08s Open com.timelapse.flash.onyx
+    t =     6.09s     Launch com.timelapse.flash.onyx
+2026-12-17 18:26:03.131 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:26:03.131 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:26:03.137 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     6.30s         Setting up automation session
+    t =     6.87s         Wait for com.timelapse.flash.onyx to idle
+    t =     7.98s Waiting 12.0s for "同意并继续" Button to exist
+    t =     9.06s     Checking `Expect predicate `existsNoRetry == 1` for object "同意并继续" Button`
+    t =     9.06s         Checking existence of `"同意并继续" Button`
+    t =     9.16s Added attachment named '14-privacy-consent'
+    t =     9.16s Tap "同意并继续" Button
+    t =     9.16s     Wait for com.timelapse.flash.onyx to idle
+    t =     9.17s     Find the "同意并继续" Button
+    t =     9.17s     Check for interrupting elements affecting "同意并继续" Button
+    t =     9.18s     Synthesize event
+    t =     9.46s     Wait for com.timelapse.flash.onyx to idle
+    t =     9.47s Waiting 8.0s for "继续" Button to exist
+    t =    10.53s     Checking `Expect predicate `existsNoRetry == 1` for object "继续" Button`
+    t =    10.54s         Checking existence of `"继续" Button`
+    t =    10.65s Added attachment named '15-onboarding-page1'
+    t =    10.65s Tap "继续" Button
+    t =    10.65s     Wait for com.timelapse.flash.onyx to idle
+    t =    10.65s     Find the "继续" Button
+    t =    10.66s     Check for interrupting elements affecting "继续" Button
+    t =    10.67s     Synthesize event
+    t =    10.95s     Wait for com.timelapse.flash.onyx to idle
+    t =    12.11s Added attachment named '16-onboarding-page2'
+    t =    12.11s Tap "继续" Button
+    t =    12.11s     Wait for com.timelapse.flash.onyx to idle
+    t =    12.12s     Find the "继续" Button
+    t =    12.13s     Check for interrupting elements affecting "继续" Button
+    t =    12.13s     Synthesize event
+    t =    12.42s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.44s Waiting 8.0s for Button (First Match) to exist
+    t =    14.52s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    14.52s         Checking existence of `Button (First Match)`
+    t =    14.55s Find the "恢复购买" Button
+    t =    14.64s Added attachment named '17-onboarding-paywall'
+    t =    14.64s Find the "关闭" Button
+    t =    14.65s Tap "关闭" Button
+    t =    14.65s     Wait for com.timelapse.flash.onyx to idle
+    t =    14.65s     Find the "关闭" Button
+    t =    14.66s     Check for interrupting elements affecting "xmark" Button
+    t =    14.66s     Synthesize event
+    t =    14.95s     Wait for com.timelapse.flash.onyx to idle
+    t =    14.95s Waiting 8.0s for "tab.icfHome" Button to exist
+    t =    16.01s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =    16.01s         Checking existence of `"tab.icfHome" Button`
+    t =    16.09s Added attachment named '18-onboarding-complete-home'
+    t =    16.09s Tear Down
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testOnboardingFlow]' passed (16.315 seconds).
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall]' started.
+    t =     0.00s Start Test at 2026-12-17 18:26:13.360
+    t =     0.02s Set Up
+    t =     0.02s     Terminate com.timelapse.flash.onyx:16702
+2026-12-17 18:26:13.413 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:26:13.413 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.12s     Open com.timelapse.flash.onyx
+    t =     2.12s         Launch com.timelapse.flash.onyx
+2026-12-17 18:26:15.485 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-17 18:26:15.485 xcodebuild[16401:20217287] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-17 18:26:15.495 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.34s             Setting up automation session
+    t =     2.95s             Wait for com.timelapse.flash.onyx to idle
+<unknown>:0: warning: -[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall] : Invalid frame dimension (negative or non-finite).
+    t =     4.06s Waiting 20.0s for "tab.icfHome" Button to exist
+    t =     5.12s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =     5.12s         Checking existence of `"tab.icfHome" Button`
+    t =     5.24s Added attachment named '01-home-expanded'
+    t =     5.24s Swipe up Target Application 'com.timelapse.flash.onyx'
+    t =     5.24s     Wait for com.timelapse.flash.onyx to idle
+    t =     5.24s     Find the Target Application 'com.timelapse.flash.onyx'
+    t =     5.25s     Check for interrupting elements affecting "胶片感CCD" Application
+    t =     5.26s     Synthesize event
+    t =     5.68s     Wait for com.timelapse.flash.onyx to idle
+    t =     7.36s Added attachment named '02-home-collapsed'
+    t =     7.36s Waiting 4.0s for "home.switchStyle" Button to exist
+    t =     8.44s     Checking `Expect predicate `existsNoRetry == 1` for object "home.switchStyle" Button`
+    t =     8.44s         Checking existence of `"home.switchStyle" Button`
+    t =     8.46s Tap "home.switchStyle" Button
+    t =     8.46s     Wait for com.timelapse.flash.onyx to idle
+    t =     8.47s     Find the "home.switchStyle" Button
+    t =     8.48s     Check for interrupting elements affecting "home.switchStyle" Button
+    t =     8.49s     Synthesize event
+    t =     8.79s     Wait for com.timelapse.flash.onyx to idle
+    t =     9.79s Waiting 6.0s for "开始创作" StaticText to exist
+    t =    10.84s     Checking `Expect predicate `existsNoRetry == 1` for object "开始创作" StaticText`
+    t =    10.84s         Checking existence of `"开始创作" StaticText`
+    t =    10.95s Added attachment named '03-secondary-home'
+    t =    10.95s Waiting 4.0s for "secondary.switchStyle" Button to exist
+    t =    12.00s     Checking `Expect predicate `existsNoRetry == 1` for object "secondary.switchStyle" Button`
+    t =    12.00s         Checking existence of `"secondary.switchStyle" Button`
+    t =    12.01s Tap "secondary.switchStyle" Button
+    t =    12.01s     Wait for com.timelapse.flash.onyx to idle
+    t =    12.02s     Find the "secondary.switchStyle" Button
+    t =    12.02s     Check for interrupting elements affecting "secondary.switchStyle" Button
+    t =    12.03s     Synthesize event
+    t =    12.32s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.34s Tap "tab.icfMine" Button
+    t =    13.34s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.34s     Find the "tab.icfMine" Button
+    t =    13.37s     Check for interrupting elements affecting "tab.icfMine" Button
+    t =    13.39s     Synthesize event
+    t =    13.67s     Wait for com.timelapse.flash.onyx to idle
+    t =    13.68s Waiting 8.0s for "我的" StaticText to exist
+    t =    14.74s     Checking `Expect predicate `existsNoRetry == 1` for object "我的" StaticText`
+    t =    14.74s         Checking existence of `"我的" StaticText`
+    t =    14.83s Added attachment named '04-mine'
+    t =    14.83s Checking existence of `"mine.memberCard" Button`
+    t =    14.84s Tap "mine.memberCard" Button
+    t =    14.84s     Wait for com.timelapse.flash.onyx to idle
+    t =    14.84s     Find the "mine.memberCard" Button
+    t =    14.85s     Check for interrupting elements affecting "mine.memberCard" Button
+    t =    14.86s     Synthesize event
+    t =    15.15s     Wait for com.timelapse.flash.onyx to idle
+    t =    15.56s Waiting 8.0s for "关闭" Button to exist
+    t =    16.62s     Checking `Expect predicate `existsNoRetry == 1` for object "关闭" Button`
+    t =    16.62s         Checking existence of `"关闭" Button`
+    t =    16.66s Checking existence of `"恢复购买" Button`
+    t =    16.68s Find the "恢复购买" Button
+    t =    16.70s Find the "会员服务协议" Button
+    t =    16.72s Checking existence of `Button (First Match)`
+    t =    16.73s Find the Button (First Match)
+    t =    16.80s Added attachment named '05-paywall'
+    t =    16.80s Tap "关闭" Button
+    t =    16.80s     Wait for com.timelapse.flash.onyx to idle
+    t =    16.80s     Find the "关闭" Button
+    t =    16.81s     Check for interrupting elements affecting "xmark" Button
+    t =    16.82s     Synthesize event
+    t =    17.11s     Wait for com.timelapse.flash.onyx to idle
+    t =    18.54s Added attachment named '06-mine-after-paywall'
+    t =    18.54s Tap "tab.icfCamera" Button
+    t =    18.54s     Wait for com.timelapse.flash.onyx to idle
+    t =    18.54s     Find the "tab.icfCamera" Button
+    t =    18.55s     Check for interrupting elements affecting "tab.icfCamera" Button
+    t =    18.56s     Synthesize event
+    t =    18.85s     Wait for com.timelapse.flash.onyx to idle
+    t =    21.01s Added attachment named '07-camera'
+    t =    21.01s Waiting 8.0s for "camera.shutter" Button to exist
+    t =    22.08s     Checking `Expect predicate `existsNoRetry == 1` for object "camera.shutter" Button`
+    t =    22.08s         Checking existence of `"camera.shutter" Button`
+    t =    22.10s Tap "camera.shutter" Button
+    t =    22.10s     Wait for com.timelapse.flash.onyx to idle
+    t =    22.10s     Find the "camera.shutter" Button
+    t =    22.10s     Check for interrupting elements affecting "camera.shutter" Button
+    t =    22.11s     Synthesize event
+    t =    22.40s     Wait for com.timelapse.flash.onyx to idle
+    t =    25.66s Waiting 8.0s for "保存" Button to exist
+    t =    26.70s     Checking `Expect predicate `existsNoRetry == 1` for object "保存" Button`
+    t =    26.70s         Checking existence of `"保存" Button`
+    t =    26.79s Added attachment named '08-photo-result'
+    t =    26.80s Waiting 4.0s for "去修图" Button to exist
+    t =    27.86s     Checking `Expect predicate `existsNoRetry == 1` for object "去修图" Button`
+    t =    27.86s         Checking existence of `"去修图" Button`
+    t =    27.89s Tap "去修图" Button
+    t =    27.89s     Wait for com.timelapse.flash.onyx to idle
+    t =    27.89s     Find the "去修图" Button
+    t =    27.91s     Check for interrupting elements affecting "去修图" Button
+    t =    27.92s     Synthesize event
+    t =    28.20s     Wait for com.timelapse.flash.onyx to idle
+    t =    28.55s Waiting 8.0s for "图片美化" StaticText to exist
+    t =    29.60s     Checking `Expect predicate `existsNoRetry == 1` for object "图片美化" StaticText`
+    t =    29.60s         Checking existence of `"图片美化" StaticText`
+    t =    29.70s Added attachment named '09-editor-tools'
+    t =    29.70s Checking existence of `"调整" Button`
+    t =    29.72s Tap "调整" Button
+    t =    29.72s     Wait for com.timelapse.flash.onyx to idle
+    t =    29.72s     Find the "调整" Button
+    t =    29.73s     Check for interrupting elements affecting "调整" Button
+    t =    29.74s     Synthesize event
+    t =    30.03s     Wait for com.timelapse.flash.onyx to idle
+    t =    31.14s Added attachment named '10-editor-adjust'
+    t =    31.14s Checking existence of `"editor.close" Button`
+    t =    31.15s Tap "editor.close" Button
+    t =    31.15s     Wait for com.timelapse.flash.onyx to idle
+    t =    31.15s     Find the "editor.close" Button
+    t =    31.16s     Check for interrupting elements affecting "editor.close" Button
+    t =    31.17s     Synthesize event
+    t =    31.46s     Wait for com.timelapse.flash.onyx to idle
+    t =    32.81s Checking existence of `"返回" Button`
+    t =    32.83s Tap "返回" Button
+    t =    32.83s     Wait for com.timelapse.flash.onyx to idle
+    t =    32.84s     Find the "返回" Button
+    t =    32.84s     Check for interrupting elements affecting "返回" Button
+    t =    32.85s     Synthesize event
+    t =    33.14s     Wait for com.timelapse.flash.onyx to idle
+    t =    33.48s Tap "tab.icfHome" Button
+    t =    33.48s     Wait for com.timelapse.flash.onyx to idle
+    t =    33.49s     Find the "tab.icfHome" Button
+    t =    33.51s     Check for interrupting elements affecting "tab.icfHome" Button
+    t =    33.52s     Synthesize event
+    t =    33.81s     Wait for com.timelapse.flash.onyx to idle
+    t =    33.82s Waiting 5.0s for "tab.icfHome" Button to exist
+    t =    34.88s     Checking `Expect predicate `existsNoRetry == 1` for object "tab.icfHome" Button`
+    t =    34.88s         Checking existence of `"tab.icfHome" Button`
+    t =    34.91s Tear Down
+Test Case '-[ImageChensongFovbaUITests.ImageChensongFovbaUITests testPrimaryNavigationAndPaywall]' passed (35.142 seconds).
+Test Suite 'ImageChensongFovbaUITests' passed at 2026-12-17 18:26:48.502.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 65.799 (65.805) seconds
+Test Suite 'ImageChensongFovbaUITests.xctest' passed at 2026-12-17 18:26:48.503.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 65.799 (65.806) seconds
+Test Suite 'All tests' passed at 2026-12-17 18:26:48.504.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 65.799 (65.808) seconds
+2026-12-17 18:26:48.560 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:26:48.560 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:26:48.576 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-17 18:26:48.576 xcodebuild[16401:20217287] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
